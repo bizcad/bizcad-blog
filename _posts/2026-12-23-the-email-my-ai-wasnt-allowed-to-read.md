@@ -1,8 +1,9 @@
 ---
-title: "The email my AI wasn’t allowed to read"
+title: "The Email My AI Wasn’t Allowed to Read"
 date: '2026-12-23T12:00:00.000Z'
-excerpt: "Anthropic’s AI was allowed to read its own advertising, but not its own expiration notice."
+excerpt: "Anthropic's AI was allowed to read its own advertising, but not its own expiration notice. The intelligence discovered a governance defect but lacked the authority to repair it."
 author: Nicholas Stein
+tags: [ai, governance, authority, automation, philosophy, srcgeee]
 ---
 
 *December 23, 2026 - Nick Stein*
@@ -13,13 +14,12 @@ Anthropic’s AI was allowed to read its own advertising, but not its own expira
 
 ## What happened
 
-Claude Duet, Anthropic’s new proactive assistant app (still in preview), has some connectors to email.  I hook up the connector to my personal email.  Duet reads my inbox so it can tell me what needs my attention. Duet reminds me about two Anthropic marketing emails, but fails to alert me to a Security alert and an API key that needs rotating because it’s about to expire.  I asked Duet "Can you see the expiration notification?" Its response is revealing and funny:
+Claude Duet, Anthropic’s new proactive assistant app (still in preview), has some connectors to email.  I hook up the connector to my personal email.  Duet reads my inbox so it can tell me what needs my attention. Duet reminds me about two Anthropic marketing emails, but fails to alert me to a Security alert and an API key that needs rotating because it is about to expire.  I asked Duet "Can you see the expiration notification?" Its response is revealing and funny:
 
-```markdown
-No, I can't see that one. Around 12:04 PM inbox has one message that my mail access hides on purpose: it's an automated account email from Anthropic, the kind that carries a sign-in link, code or account notice. You can read it in Outlook itself.
+> No, I can't see that one. Around 12:04 PM inbox has one message that my mail access hides on purpose: it's an automated account email from Anthropic, the kind that carries a sign-in link, code or account notice. You can read it in Outlook itself.
+>
+> The only other mail in that window is two informational notes from Anthropic. If you tell me what the notice says has expired, I can help with what comes next.
 
-The only other mail in that window is two informational notes from Anthropic. If you tell me what the notice says has expired, I can help with what comes next.
-```
 I told Duet plainly how Anthropic’s own mail sorts out. Action-required notices and security alerts are critical to my security. Informational and marketing mail is interesting only because Anthropic keeps shipping features.  Duet could see the marketing. It could not see two messages from the Claude Team sitting in my Other folder, one of them an expiration notice, and the other a Security Alert. The emails I most needed to read were the ones it wasn’t allowed to open. 
 
 Duet agreed with my logic and submitted my conversation to a Customer Support ticket. I had a good laugh, because this is FACA at work.
