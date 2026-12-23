@@ -1,7 +1,7 @@
 ---
 title: "The Email My AI Wasn’t Allowed to Read"
 date: '2026-12-23T12:00:00.000Z'
-excerpt: "Anthropic's AI was allowed to read its own advertising, but not its own expiration notice. The intelligence discovered a governance defect but lacked the authority to repair it."
+excerpt: "Anthropic's AI was allowed to read its own advertising, but not its own expiration notice."
 author: Nicholas Stein
 tags: [ai, governance, authority, automation, philosophy, srcgeee]
 ---
